@@ -6,7 +6,7 @@ ENV TZ='Europe/Berlin'
 RUN apt-get update \
   && apt-get upgrade -y \
   && apt-get install -y --no-install-recommends \
-    apt-utils mariadb-client iputils-ping locales sudo curl git hwinfo bat btop jq fzf lsd micro \
+    apt-utils mariadb-client iputils-ping locales sudo curl git hwinfo bat btop jq fzf lsd micro unzip \
     zsh zsh-autosuggestions zsh-syntax-highlighting \
     libfreetype6-dev libicu-dev libmagickwand-dev libjpeg62-turbo-dev libpng-dev libwebp-dev libzip-dev libavif-dev \
   && sed -i '/en_US.UTF-8/s/^# //g' /etc/locale.gen && locale-gen \
